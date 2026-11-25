@@ -1,0 +1,32 @@
+[
+ {
+  "topic": "heatwave",
+  "audience": "child",
+  "text": "Avoid direct sun roughly 11 AM-4 PM, keep children hydrated, schedule outdoor activity for cooler hours, and never leave a child in a parked vehicle. NDMA also directs schools to adjust schedules to protect students. (Paraphrased: NDMA heatwave advisory, 25 Apr 2025; NDMA June 2025 advisory as reported by Geo)"
+ },
+ {
+  "topic": "heatwave",
+  "audience": "elderly",
+  "text": "Give older people special attention: check on them regularly, keep them hydrated and out of direct sun between about 11 AM and 4 PM, and get a doctor at once if they feel dizzy, nauseous or weak. (Paraphrased: NDMA heatwave advisory, 25 Apr 2025)"
+ },
+ {
+  "topic": "heatwave",
+  "audience": "outdoor labourer",
+  "text": "Plan outdoor work for the cooler parts of the day, avoid direct sun between about 11 AM and 4 PM, carry and drink plenty of water, wear light loose clothing with a hat, and seek a doctor if dizzy, nauseous or weak. (Paraphrased: NDMA heatwave advisory, 25 Apr 2025)"
+ },
+ {
+  "topic": "air quality",
+  "audience": "asthma patient",
+  "text": "Keep the rescue inhaler with you at all times because air pollution can trigger attacks; reduce or move outdoor activity indoors on poor-air days and stay away from busy roads. (Paraphrased: Health Canada, Air quality and children's health)"
+ },
+ {
+  "topic": "air quality",
+  "audience": "child",
+  "text": "Check local air quality often, choose low-exposure activities when symptoms appear, keep outdoor play away from busy roads, and have an action plan for poor-air days. (Paraphrased: Health Canada, Air quality and children's health)"
+ },
+ {
+  "topic": "air quality",
+  "audience": "general",
+  "text": "Monitor local air quality regularly and adjust outdoor activity according to the reading, doing less strenuous outdoor activity when air quality is poor. (Paraphrased: Health Canada, Air quality and children's health)"
+ }
+]
